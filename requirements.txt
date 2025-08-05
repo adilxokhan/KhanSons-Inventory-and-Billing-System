@@ -1,0 +1,7 @@
+streamlit
+mysql-connector-python
+pandas
+bcrypt
+plotly
+fpdf
+openpyx1
